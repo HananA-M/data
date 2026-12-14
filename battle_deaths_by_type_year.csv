@@ -1,0 +1,105 @@
+year,conflict_type_label,conflict_count,deaths_best,deaths_low,deaths_high
+1989,Internationalized intrastate,5,11145,7728,30892
+1989,Interstate,2,868,770,2026
+1989,Intrastate,34,43654,42635,52763
+1990,Internationalized intrastate,3,3403,1825,4715
+1990,Interstate,2,1086,1084,1086
+1990,Intrastate,44,75808,74176,92019
+1991,Internationalized intrastate,2,587,586,1298
+1991,Interstate,2,21889,21846,26398
+1991,Intrastate,49,47879,45679,63723
+1992,Internationalized intrastate,5,26576,23564,32184
+1992,Interstate,1,25,25,33
+1992,Intrastate,45,26809,26379,45953
+1993,Internationalized intrastate,6,16328,15355,20061
+1993,Intrastate,38,28626,28573,47701
+1994,Internationalized intrastate,2,984,984,1424
+1994,Interstate,1,42,42,42
+1994,Intrastate,47,37497,36213,56705
+1995,Internationalized intrastate,2,1840,1834,2701
+1995,Interstate,1,99,92,303
+1995,Intrastate,38,34816,33770,49208
+1996,Internationalized intrastate,3,4649,4509,5441
+1996,Interstate,2,91,91,92
+1996,Intrastate,36,24163,23860,29556
+1997,Internationalized intrastate,4,15275,14855,26455
+1997,Interstate,1,127,127,133
+1997,Intrastate,34,24987,22209,35445
+1998,Internationalized intrastate,6,10521,10194,14204
+1998,Interstate,2,1147,365,2143
+1998,Intrastate,32,28570,27588,35899
+1999,Internationalized intrastate,6,10580,10153,20097
+1999,Interstate,2,48126,48106,48700
+1999,Intrastate,32,22738,21774,35251
+2000,Internationalized intrastate,4,3147,2456,7378
+2000,Interstate,2,50225,50221,50263
+2000,Intrastate,34,25302,23736,33828
+2001,Internationalized intrastate,5,5683,5527,13165
+2001,Interstate,2,1445,1436,2161
+2001,Intrastate,31,16495,14284,23473
+2002,Internationalized intrastate,3,1512,1494,1936
+2002,Interstate,1,212,212,233
+2002,Intrastate,29,19433,17400,27161
+2003,Internationalized intrastate,3,2724,2610,3931
+2003,Interstate,2,8164,8164,14090
+2003,Intrastate,28,12377,12057,15572
+2004,Internationalized intrastate,4,5634,5579,8806
+2004,Intrastate,29,14082,13631,17971
+2005,Internationalized intrastate,5,5064,4793,6684
+2005,Intrastate,28,7373,7233,8895
+2006,Internationalized intrastate,5,9496,8610,11509
+2006,Intrastate,28,10791,10453,17395
+2007,Internationalized intrastate,4,10792,10020,13138
+2007,Intrastate,31,8589,8372,12350
+2008,Internationalized intrastate,7,10253,9724,13148
+2008,Interstate,1,35,35,44
+2008,Intrastate,31,18579,18255,24039
+2009,Internationalized intrastate,7,12844,11477,15489
+2009,Intrastate,30,23162,21178,29427
+2010,Internationalized intrastate,8,11601,10861,14092
+2010,Intrastate,23,10051,9738,14492
+2011,Internationalized intrastate,9,17400,16492,22395
+2011,Interstate,1,29,29,36
+2011,Intrastate,27,8207,7955,11788
+2012,Internationalized intrastate,9,14749,14275,16532
+2012,Interstate,1,367,367,1099
+2012,Intrastate,23,59039,57117,67892
+2013,Internationalized intrastate,10,14023,13195,17932
+2013,Interstate,1,31,31,33
+2013,Intrastate,28,79441,75721,90383
+2014,Internationalized intrastate,17,99804,95375,111063
+2014,Interstate,1,49,46,68
+2014,Intrastate,28,16152,15581,20297
+2015,Internationalized intrastate,21,97913,93783,108544
+2015,Interstate,1,63,62,64
+2015,Intrastate,32,6503,6330,11492
+2016,Internationalized intrastate,18,82656,78436,94069
+2016,Interstate,2,125,125,312
+2016,Intrastate,34,7983,7565,11702
+2017,Internationalized intrastate,23,65653,63145,74248
+2017,Interstate,1,151,151,153
+2017,Intrastate,30,6333,6072,7598
+2018,Internationalized intrastate,19,49570,46939,58111
+2018,Interstate,2,240,237,296
+2018,Intrastate,31,5356,4945,6548
+2019,Internationalized intrastate,26,47963,44567,55984
+2019,Interstate,2,302,277,328
+2019,Intrastate,29,4411,3798,5410
+2020,Internationalized intrastate,27,68271,62930,82689
+2020,Interstate,3,648,585,667
+2020,Intrastate,27,4220,3395,5831
+2021,Internationalized intrastate,26,194704,189716,212017
+2021,Interstate,2,222,217,232
+2021,Intrastate,26,4890,4597,13474
+2022,Internationalized intrastate,22,179055,177087,189995
+2022,Interstate,3,99679,72723,172629
+2022,Intrastate,31,6247,5488,16082
+2023,Internationalized intrastate,21,42138,41153,50305
+2023,Interstate,2,76414,71225,135265
+2023,Intrastate,36,20365,19633,38939
+2024,Internationalized intrastate,19,33129,32007,36804
+2024,Interstate,4,102860,81633,127850
+2024,Intrastate,36,19049,17940,31177
+2025,Internationalized intrastate,22,17297,16416,41267
+2025,Interstate,8,97440,89280,144351
+2025,Intrastate,35,38906,35692,51578
