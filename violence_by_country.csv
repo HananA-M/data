@@ -1,0 +1,294 @@
+country,country_id,violence_type_label,recorded_events,estimated_fatalities,mean_fatalities
+Afghanistan,700,Non-state conflict,363,4457,12.278236914600551
+Afghanistan,700,One-sided violence,1991,12416,6.236062280261176
+Afghanistan,700,State-based conflict,40122,301354,7.5109416280344945
+Albania,339,State-based conflict,10,26,2.6
+Algeria,615,Non-state conflict,20,489,24.45
+Algeria,615,One-sided violence,311,1744,5.607717041800643
+Algeria,615,State-based conflict,3848,19014,4.9412681912681915
+Angola,540,One-sided violence,391,2579,6.595907928388747
+Angola,540,State-based conflict,1724,30798,17.864269141531324
+Argentina,160,One-sided violence,198,295,1.4898989898989898
+Argentina,160,State-based conflict,1,0,0.0
+Armenia,371,One-sided violence,1,7,7.0
+Armenia,371,State-based conflict,76,382,5.026315789473684
+Australia,900,One-sided violence,1,1,1.0
+Australia,900,State-based conflict,1,1,1.0
+Austria,305,One-sided violence,1,4,4.0
+Azerbaijan,373,One-sided violence,2,774,387.0
+Azerbaijan,373,State-based conflict,798,13575,17.01127819548872
+Bahrain,692,One-sided violence,44,37,0.8409090909090909
+Bangladesh,771,Non-state conflict,263,747,2.840304182509506
+Bangladesh,771,One-sided violence,173,647,3.739884393063584
+Bangladesh,771,State-based conflict,280,461,1.6464285714285714
+Belgium,211,One-sided violence,3,35,11.666666666666666
+Belgium,211,State-based conflict,3,5,1.6666666666666667
+Benin,434,One-sided violence,14,38,2.7142857142857144
+Benin,434,State-based conflict,82,296,3.6097560975609757
+Bhutan,760,One-sided violence,1,0,0.0
+Bhutan,760,State-based conflict,1,4,4.0
+Bolivia,145,Non-state conflict,13,54,4.153846153846154
+Bosnia-Herzegovina,346,Non-state conflict,1,1,1.0
+Bosnia-Herzegovina,346,One-sided violence,295,13700,46.440677966101696
+Bosnia-Herzegovina,346,State-based conflict,9044,49834,5.510172490048651
+Botswana,571,One-sided violence,1,1,1.0
+Brazil,140,Non-state conflict,8183,19790,2.418428449224001
+Brazil,140,One-sided violence,751,901,1.1997336884154461
+Burkina Faso,439,Non-state conflict,67,658,9.82089552238806
+Burkina Faso,439,One-sided violence,692,7173,10.365606936416185
+Burkina Faso,439,State-based conflict,1724,14103,8.180394431554525
+Burundi,516,Non-state conflict,296,5574,18.83108108108108
+Burundi,516,One-sided violence,1749,34196,19.551743853630647
+Burundi,516,State-based conflict,1143,11182,9.783027121609798
+Cambodia (Kampuchea),811,One-sided violence,108,750,6.944444444444445
+Cambodia (Kampuchea),811,State-based conflict,453,4496,9.92494481236203
+Cameroon,471,Non-state conflict,65,359,5.523076923076923
+Cameroon,471,One-sided violence,979,2705,2.763023493360572
+Cameroon,471,State-based conflict,1284,6089,4.742211838006231
+Canada,20,Non-state conflict,35,93,2.657142857142857
+Central African Republic,482,Non-state conflict,401,3995,9.962593516209477
+Central African Republic,482,One-sided violence,1153,8470,7.3460537727666955
+Central African Republic,482,State-based conflict,545,3825,7.018348623853211
+Chad,483,Non-state conflict,61,1060,17.37704918032787
+Chad,483,One-sided violence,182,2362,12.978021978021978
+Chad,483,State-based conflict,245,8193,33.440816326530616
+China,710,Non-state conflict,3,187,62.333333333333336
+China,710,One-sided violence,18,2667,148.16666666666666
+China,710,State-based conflict,18,72,4.0
+Colombia,100,Non-state conflict,783,4510,5.7598978288633464
+Colombia,100,One-sided violence,9383,18303,1.9506554406906107
+Colombia,100,State-based conflict,6315,26084,4.130482977038796
+Comoros,581,Non-state conflict,3,40,13.333333333333334
+Comoros,581,State-based conflict,4,85,21.25
+Congo,484,One-sided violence,102,1396,13.686274509803921
+Congo,484,State-based conflict,137,14272,104.17518248175182
+Costa Rica,94,Non-state conflict,198,212,1.0707070707070707
+Croatia,344,One-sided violence,13,165,12.692307692307692
+Croatia,344,State-based conflict,144,1313,9.118055555555555
+Cyprus,352,One-sided violence,1,1,1.0
+DR Congo (Zaire),490,Non-state conflict,1249,21144,16.928742994395517
+DR Congo (Zaire),490,One-sided violence,6078,89574,14.73741362290227
+DR Congo (Zaire),490,State-based conflict,2751,39353,14.304980007270084
+Djibouti,522,Non-state conflict,5,41,8.2
+Djibouti,522,One-sided violence,12,61,5.083333333333333
+Djibouti,522,State-based conflict,44,414,9.409090909090908
+Ecuador,130,Non-state conflict,972,1764,1.8148148148148149
+Ecuador,130,One-sided violence,5,14,2.8
+Ecuador,130,State-based conflict,7,63,9.0
+Egypt,651,Non-state conflict,89,325,3.651685393258427
+Egypt,651,One-sided violence,194,1220,6.288659793814433
+Egypt,651,State-based conflict,907,4661,5.1389195148842335
+El Salvador,92,Non-state conflict,10,62,6.2
+El Salvador,92,One-sided violence,88,146,1.6590909090909092
+El Salvador,92,State-based conflict,115,5865,51.0
+Eritrea,531,One-sided violence,5,0,0.0
+Eritrea,531,State-based conflict,48,19940,415.4166666666667
+Ethiopia,530,Non-state conflict,437,9164,20.97025171624714
+Ethiopia,530,One-sided violence,2006,15365,7.6595214356929215
+Ethiopia,530,State-based conflict,4243,485141,114.33914683007306
+France,220,Non-state conflict,44,50,1.1363636363636365
+France,220,One-sided violence,10,239,23.9
+France,220,State-based conflict,9,11,1.2222222222222223
+Gambia,420,One-sided violence,6,11,1.8333333333333333
+Georgia,372,Non-state conflict,8,64,8.0
+Georgia,372,One-sided violence,9,127,14.11111111111111
+Georgia,372,State-based conflict,242,3241,13.392561983471074
+Germany,260,One-sided violence,2,15,7.5
+Germany,260,State-based conflict,4,8,2.0
+Ghana,452,Non-state conflict,79,2593,32.822784810126585
+Guatemala,90,Non-state conflict,41,192,4.682926829268292
+Guatemala,90,One-sided violence,248,2355,9.495967741935484
+Guatemala,90,State-based conflict,271,439,1.6199261992619927
+Guinea,438,Non-state conflict,9,204,22.666666666666668
+Guinea,438,One-sided violence,50,297,5.94
+Guinea,438,State-based conflict,24,647,26.958333333333332
+Guinea-Bissau,404,State-based conflict,22,706,32.09090909090909
+Guyana,110,One-sided violence,3,29,9.666666666666666
+Haiti,41,Non-state conflict,25,462,18.48
+Haiti,41,One-sided violence,376,3253,8.65159574468085
+Haiti,41,State-based conflict,158,1843,11.664556962025317
+Honduras,91,Non-state conflict,83,358,4.313253012048193
+Honduras,91,One-sided violence,57,148,2.5964912280701755
+India,750,Non-state conflict,681,5353,7.860499265785609
+India,750,One-sided violence,4929,13137,2.6652465003043213
+India,750,State-based conflict,12599,43147,3.424636875942535
+Indonesia,850,Non-state conflict,162,2779,17.15432098765432
+Indonesia,850,One-sided violence,599,2474,4.130217028380635
+Indonesia,850,State-based conflict,1294,4147,3.204791344667697
+Iran,630,One-sided violence,307,750,2.44299674267101
+Iran,630,State-based conflict,450,3341,7.424444444444444
+Iraq,645,Non-state conflict,146,2990,20.47945205479452
+Iraq,645,One-sided violence,1702,20018,11.761457109283196
+Iraq,645,State-based conflict,7958,104910,13.182960542849962
+Israel,666,Non-state conflict,106,323,3.047169811320755
+Israel,666,One-sided violence,706,1998,2.830028328611898
+Israel,666,State-based conflict,10742,70707,6.582293800037237
+Italy,325,State-based conflict,1,0,0.0
+Ivory Coast,437,Non-state conflict,50,756,15.12
+Ivory Coast,437,One-sided violence,246,1933,7.857723577235772
+Ivory Coast,437,State-based conflict,67,976,14.567164179104477
+Jamaica,51,Non-state conflict,34,195,5.735294117647059
+Jordan,663,Non-state conflict,1,3,3.0
+Jordan,663,One-sided violence,2,60,30.0
+Jordan,663,State-based conflict,6,38,6.333333333333333
+Kenya,501,Non-state conflict,572,4455,7.788461538461538
+Kenya,501,One-sided violence,329,1274,3.872340425531915
+Kenya,501,State-based conflict,345,996,2.8869565217391306
+Kingdom of eSwatini (Swaziland),572,One-sided violence,23,59,2.5652173913043477
+Kuwait,690,One-sided violence,15,312,20.8
+Kuwait,690,State-based conflict,25,1504,60.16
+Kyrgyzstan,703,Non-state conflict,25,44,1.76
+Kyrgyzstan,703,One-sided violence,5,5,1.0
+Kyrgyzstan,703,State-based conflict,53,298,5.622641509433962
+Laos,812,One-sided violence,17,101,5.9411764705882355
+Laos,812,State-based conflict,7,284,40.57142857142857
+Lebanon,660,Non-state conflict,378,2433,6.436507936507937
+Lebanon,660,One-sided violence,16,168,10.5
+Lebanon,660,State-based conflict,2204,8667,3.9323956442831216
+Lesotho,570,State-based conflict,5,78,15.6
+Liberia,450,Non-state conflict,60,3026,50.43333333333333
+Liberia,450,One-sided violence,371,17160,46.253369272237194
+Liberia,450,State-based conflict,120,3048,25.4
+Libya,620,Non-state conflict,483,4842,10.024844720496894
+Libya,620,One-sided violence,44,301,6.840909090909091
+Libya,620,State-based conflict,736,8860,12.03804347826087
+Madagascar (Malagasy),580,Non-state conflict,38,161,4.2368421052631575
+Madagascar (Malagasy),580,One-sided violence,9,73,8.11111111111111
+Malaysia,820,One-sided violence,1,0,0.0
+Malaysia,820,State-based conflict,14,71,5.071428571428571
+Mali,432,Non-state conflict,397,3433,8.64735516372796
+Mali,432,One-sided violence,870,6068,6.974712643678161
+Mali,432,State-based conflict,1812,10369,5.722406181015453
+Malta,338,One-sided violence,1,0,0.0
+Malta,338,State-based conflict,1,0,0.0
+Mauritania,435,Non-state conflict,5,102,20.4
+Mauritania,435,One-sided violence,23,63,2.739130434782609
+Mauritania,435,State-based conflict,10,34,3.4
+Mexico,70,Non-state conflict,25324,147765,5.834978676354447
+Mexico,70,One-sided violence,355,1159,3.2647887323943663
+Mexico,70,State-based conflict,35,208,5.942857142857143
+Moldova,359,State-based conflict,77,585,7.597402597402597
+Morocco,600,One-sided violence,3,51,17.0
+Morocco,600,State-based conflict,26,267,10.26923076923077
+Mozambique,541,Non-state conflict,28,224,8.0
+Mozambique,541,One-sided violence,929,4653,5.008611410118407
+Mozambique,541,State-based conflict,773,8113,10.495472186287193
+Myanmar (Burma),775,Non-state conflict,78,2282,29.256410256410255
+Myanmar (Burma),775,One-sided violence,2592,9081,3.5034722222222223
+Myanmar (Burma),775,State-based conflict,6521,22522,3.453764760006134
+Namibia,565,One-sided violence,11,8,0.7272727272727273
+Namibia,565,State-based conflict,8,55,6.875
+Nepal,790,Non-state conflict,4,30,7.5
+Nepal,790,One-sided violence,1951,2403,1.2316760635571502
+Nepal,790,State-based conflict,3701,9924,2.681437449338017
+Netherlands,210,State-based conflict,2,2,1.0
+Nicaragua,93,State-based conflict,27,565,20.925925925925927
+Niger,436,Non-state conflict,22,282,12.818181818181818
+Niger,436,One-sided violence,289,2738,9.474048442906575
+Niger,436,State-based conflict,504,5185,10.287698412698413
+Nigeria,475,Non-state conflict,2814,29725,10.563255152807391
+Nigeria,475,One-sided violence,1850,19021,10.281621621621621
+Nigeria,475,State-based conflict,3591,29635,8.252575884154831
+North Macedonia,343,One-sided violence,1,6,6.0
+North Macedonia,343,State-based conflict,54,75,1.3888888888888888
+Pakistan,770,Non-state conflict,495,4145,8.373737373737374
+Pakistan,770,One-sided violence,985,5051,5.127918781725889
+Pakistan,770,State-based conflict,7597,41489,5.461234697907068
+Panama,95,One-sided violence,1,1,1.0
+Panama,95,State-based conflict,3,920,306.6666666666667
+Papua New Guinea,910,Non-state conflict,50,629,12.58
+Papua New Guinea,910,One-sided violence,33,125,3.787878787878788
+Papua New Guinea,910,State-based conflict,78,298,3.8205128205128207
+Paraguay,150,Non-state conflict,1,1,1.0
+Paraguay,150,One-sided violence,3,6,2.0
+Paraguay,150,State-based conflict,1,150,150.0
+Peru,135,Non-state conflict,5,67,13.4
+Peru,135,One-sided violence,224,823,3.674107142857143
+Peru,135,State-based conflict,661,6932,10.48714069591528
+Philippines,840,Non-state conflict,32,220,6.875
+Philippines,840,One-sided violence,607,1518,2.500823723228995
+Philippines,840,State-based conflict,3807,19975,5.246913580246914
+Poland,290,State-based conflict,1,2,2.0
+Qatar,694,State-based conflict,2,6,3.0
+Romania,360,One-sided violence,6,199,33.166666666666664
+Romania,360,State-based conflict,10,249,24.9
+Russia (Soviet Union),365,Non-state conflict,39,671,17.205128205128204
+Russia (Soviet Union),365,One-sided violence,269,3028,11.256505576208179
+Russia (Soviet Union),365,State-based conflict,4849,37206,7.672922252010724
+Rwanda,517,Non-state conflict,5,92,18.4
+Rwanda,517,One-sided violence,2329,786104,337.52855302705024
+Rwanda,517,State-based conflict,273,7937,29.073260073260073
+Saudi Arabia,670,One-sided violence,20,97,4.85
+Saudi Arabia,670,State-based conflict,152,475,3.125
+Senegal,433,Non-state conflict,14,250,17.857142857142858
+Senegal,433,One-sided violence,132,472,3.5757575757575757
+Senegal,433,State-based conflict,151,1447,9.582781456953642
+Serbia (Yugoslavia),345,Non-state conflict,363,1903,5.242424242424242
+Serbia (Yugoslavia),345,One-sided violence,121,1019,8.421487603305785
+Serbia (Yugoslavia),345,State-based conflict,720,5851,8.126388888888888
+Sierra Leone,451,Non-state conflict,12,81,6.75
+Sierra Leone,451,One-sided violence,852,8893,10.437793427230046
+Sierra Leone,451,State-based conflict,633,11470,18.12006319115324
+Solomon Islands,940,State-based conflict,1,2,2.0
+Somalia,520,Non-state conflict,821,12902,15.714981729598051
+Somalia,520,One-sided violence,710,2746,3.867605633802817
+Somalia,520,State-based conflict,5701,52722,9.247851254165935
+South Africa,560,Non-state conflict,2284,4504,1.9719789842381787
+South Africa,560,One-sided violence,567,765,1.3492063492063493
+South Africa,560,State-based conflict,57,361,6.333333333333333
+South Sudan,626,Non-state conflict,249,6921,27.795180722891565
+South Sudan,626,One-sided violence,380,2958,7.78421052631579
+South Sudan,626,State-based conflict,425,6041,14.214117647058824
+Spain,230,Non-state conflict,1,2,2.0
+Spain,230,One-sided violence,4,207,51.75
+Spain,230,State-based conflict,143,209,1.4615384615384615
+Sri Lanka,780,Non-state conflict,92,613,6.663043478260869
+Sri Lanka,780,One-sided violence,361,3750,10.387811634349031
+Sri Lanka,780,State-based conflict,4128,61265,14.841327519379846
+Sudan,625,Non-state conflict,583,24905,42.718696397941684
+Sudan,625,One-sided violence,1912,89956,47.04811715481171
+Sudan,625,State-based conflict,2788,80685,28.94010043041607
+Sweden,380,One-sided violence,1,5,5.0
+Syria,652,Non-state conflict,10218,53460,5.2319436288901935
+Syria,652,One-sided violence,4195,19153,4.565673420738975
+Syria,652,State-based conflict,73876,344257,4.659930153229737
+Tajikistan,702,Non-state conflict,6,408,68.0
+Tajikistan,702,One-sided violence,10,117,11.7
+Tajikistan,702,State-based conflict,312,9027,28.932692307692307
+Tanzania,510,Non-state conflict,1,10,10.0
+Tanzania,510,One-sided violence,101,1113,11.01980198019802
+Tanzania,510,State-based conflict,7,41,5.857142857142857
+Thailand,800,Non-state conflict,3,6,2.0
+Thailand,800,One-sided violence,1466,1961,1.3376534788540246
+Thailand,800,State-based conflict,1440,2358,1.6375
+Togo,461,Non-state conflict,1,31,31.0
+Togo,461,One-sided violence,123,628,5.105691056910569
+Togo,461,State-based conflict,31,178,5.741935483870968
+Trinidad and Tobago,52,State-based conflict,3,39,13.0
+Tunisia,616,One-sided violence,5,82,16.4
+Tunisia,616,State-based conflict,119,351,2.9495798319327733
+Turkey,640,Non-state conflict,19,37,1.9473684210526316
+Turkey,640,One-sided violence,409,1732,4.234718826405868
+Turkey,640,State-based conflict,6851,30946,4.517004816815064
+Uganda,500,Non-state conflict,99,1992,20.12121212121212
+Uganda,500,One-sided violence,566,5091,8.99469964664311
+Uganda,500,State-based conflict,1039,10073,9.694898941289702
+Ukraine,369,Non-state conflict,1,45,45.0
+Ukraine,369,One-sided violence,236,1484,6.288135593220339
+Ukraine,369,State-based conflict,40197,366610,9.120332363111675
+United Arab Emirates,696,State-based conflict,2,4,2.0
+United Kingdom,200,One-sided violence,88,154,1.75
+United Kingdom,200,State-based conflict,110,179,1.6272727272727272
+United States of America,2,Non-state conflict,13,18,1.3846153846153846
+United States of America,2,One-sided violence,18,2788,154.88888888888889
+United States of America,2,State-based conflict,2,233,116.5
+Uzbekistan,704,State-based conflict,32,400,12.5
+Venezuela,101,Non-state conflict,13,205,15.76923076923077
+Venezuela,101,One-sided violence,1470,1211,0.8238095238095238
+Venezuela,101,State-based conflict,7,147,21.0
+Yemen (North Yemen),678,Non-state conflict,817,5908,7.2313341493268055
+Yemen (North Yemen),678,One-sided violence,178,541,3.039325842696629
+Yemen (North Yemen),678,State-based conflict,5296,67528,12.750755287009063
+Zambia,551,One-sided violence,40,138,3.45
+Zimbabwe (Rhodesia),552,One-sided violence,71,328,4.619718309859155
+Zimbabwe (Rhodesia),552,State-based conflict,1,4,4.0
