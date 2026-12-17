@@ -1,0 +1,8 @@
+country,employment_observations,extreme_poverty_observations,child_mortality_observations,income_observations,life_expectancy_observations,employment_rate_first_year,employment_rate_last_year,extreme_poverty_rate_first_year,extreme_poverty_rate_last_year,child_mortality_first_year,child_mortality_last_year,income_first_year,income_last_year,life_expectancy_first_year,life_expectancy_last_year,first_matched_conflict_year,last_matched_conflict_year,matched_conflict_years
+Rwanda,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1990,2025,23
+Bosnia and Herzegovina,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1992,1995,4
+Iraq,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1948,2025,61
+Syria,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1948,2025,24
+Libya,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1987,2020,10
+Nepal,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1960,2006,14
+Colombia,35,80,80,80,80,1991,2025,1946,2025,1946,2025,1946,2025,1946,2025,1964,2025,62
